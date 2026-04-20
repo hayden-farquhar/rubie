@@ -56,7 +56,7 @@ RUBIE's Bayesian model was validated through Monte Carlo simulation (10,000 synt
 
 # Availability and extensibility
 
-RUBIE is distributed under the MIT licence. The regional priors, utility parameters, and syndrome–regimen mappings are stored as human-readable YAML configuration files, allowing researchers to adapt the tool to other regions by substituting local surveillance data. The model engine (`rubie.model`, `rubie.utility`, `rubie.adjustments`) can be imported as a Python library independently of the Streamlit interface.
+RUBIE is archived on Zenodo (DOI: [10.5281/zenodo.19657288](https://doi.org/10.5281/zenodo.19657288)) and distributed under the MIT licence. The regional priors, utility parameters, and syndrome–regimen mappings are stored as human-readable YAML configuration files, allowing researchers to adapt the tool to other regions by substituting local surveillance data. The model engine (`rubie.model`, `rubie.utility`, `rubie.adjustments`) can be imported as a Python library independently of the Streamlit interface.
 
 # Acknowledgements
 

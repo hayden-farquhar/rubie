@@ -98,6 +98,10 @@ If you use RUBIE in your research, please cite:
 
 MIT License. See [LICENSE](LICENSE).
 
+## DOI
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19657288.svg)](https://doi.org/10.5281/zenodo.19657288)
+
 ## Author
 
 Hayden Farquhar MBBS MPHTM
