@@ -1,6 +1,6 @@
 [project]
 name = "rubie"
-version = "1.0.0"
+version = "1.0.1"
 description = "RUBIE — Rural Updating Bayesian Infection Engine: empirical antibiotic decision support for rural Australian hospitals"
 readme = "README.md"
 license = {text = "MIT"}
