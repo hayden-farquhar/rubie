@@ -13,7 +13,7 @@ A hierarchical Bayesian decision tool for empirical antibiotic selection in rura
 
 ## Live demo
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://rubie.streamlit.app)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://rubie-tool.streamlit.app)
 
 ## Quick start
 
