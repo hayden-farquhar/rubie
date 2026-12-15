@@ -59,6 +59,28 @@ def main():
         page_icon="🔬",
         layout="wide",
     )
+
+    # Tool taken offline 16 December 2026 while its methodology is under review.
+    # To restore the interface, delete this block up to and including st.stop().
+    st.title("RUBIE is offline")
+    st.error(
+        "This decision tool has been taken offline while its methodology is "
+        "under review. It is not available for use."
+    )
+    st.markdown(
+        "RUBIE was a research prototype. It was never validated for clinical "
+        "use and was never intended to guide the care of individual patients. "
+        "Do not rely on any recommendation previously obtained from it. Consult "
+        "current Therapeutic Guidelines and your local antimicrobial stewardship "
+        "service instead."
+    )
+    st.markdown(
+        "The source code remains publicly available for inspection at "
+        "https://github.com/hayden-farquhar/rubie and is archived at "
+        "https://doi.org/10.5281/zenodo.19657288. The accompanying manuscript is "
+        "unpublished; its findings should be treated as provisional."
+    )
+    st.stop()
     st.title("RUBIE")
     st.caption("Rural Updating Bayesian Infection Engine — empirical antibiotic decision support for rural Australian hospitals")
     st.warning(
