@@ -95,7 +95,7 @@ rubie/
 
 If you use RUBIE in your research, please cite:
 
-> Farquhar H. A hierarchical Bayesian decision tool for empirical antibiotic selection in rural Australian hospitals using regional susceptibility priors. *medRxiv* 2026. [DOI: pending]
+> Farquhar H. A hierarchical Bayesian decision tool for empirical antibiotic selection in rural Australian hospitals using regional susceptibility priors. *Zenodo* 2026. [DOI: 10.5281/zenodo.19674016](https://doi.org/10.5281/zenodo.19674016)
 
 ## License
 
