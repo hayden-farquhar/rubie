@@ -32,17 +32,20 @@ pytest
 
 ## Clinical syndromes
 
-RUBIE covers seven community-acquired infection syndromes with candidate regimens derived from the Australian Therapeutic Guidelines (eTG):
+RUBIE covers seven community-acquired infection syndromes. The guideline first-line comparator
+for each syndrome has been removed from this repository: those values came from Therapeutic
+Guidelines (eTG complete), whose conditions of use do not permit them to be republished. See
+`rubie/config/syndrome_regimens.yaml` to supply them from your own licensed copy.
 
-| Syndrome | Pathogens covered | eTG first-line |
-|----------|-------------------|----------------|
-| CAP (severe/ICU) | *S. pneumoniae*, *S. aureus*, *E. coli*, *K. pneumoniae*, *P. aeruginosa* | Ceftriaxone |
-| CAP (moderate) | *S. pneumoniae*, *S. aureus*, *K. pneumoniae*, *E. coli* | Amoxicillin-clavulanate |
-| UTI/pyelonephritis | *E. coli*, *K. pneumoniae*, *P. aeruginosa* | Ceftriaxone |
-| Intra-abdominal | *E. coli*, *K. pneumoniae*, *P. aeruginosa* | Amoxicillin-clavulanate |
-| SSTI (severe) | *S. aureus*, *S. pneumoniae*, *E. coli*, *K. pneumoniae* | Piperacillin-tazobactam |
-| Bacteraemia (unknown) | *E. coli*, *S. aureus*, *K. pneumoniae*, *S. pneumoniae*, *P. aeruginosa* | Piperacillin-tazobactam |
-| Meningitis | *S. pneumoniae*, *S. aureus*, *E. coli*, *K. pneumoniae* | Ceftriaxone |
+| Syndrome | Pathogens covered |
+|----------|-------------------|
+| CAP (severe/ICU) | *S. pneumoniae*, *S. aureus*, *E. coli*, *K. pneumoniae*, *P. aeruginosa* |
+| CAP (moderate) | *S. pneumoniae*, *S. aureus*, *K. pneumoniae*, *E. coli* |
+| UTI/pyelonephritis | *E. coli*, *K. pneumoniae*, *P. aeruginosa* |
+| Intra-abdominal | *E. coli*, *K. pneumoniae*, *P. aeruginosa* |
+| SSTI (severe) | *S. aureus*, *S. pneumoniae*, *E. coli*, *K. pneumoniae* |
+| Bacteraemia (unknown) | *E. coli*, *S. aureus*, *K. pneumoniae*, *S. pneumoniae*, *P. aeruginosa* |
+| Meningitis | *S. pneumoniae*, *S. aureus*, *E. coli*, *K. pneumoniae* |
 
 ## Model
 
@@ -82,7 +85,7 @@ rubie/
 - **ATLAS:** Pfizer Antimicrobial Testing Leadership and Surveillance, Oceania region 2018–2024 ([atlas-surveillance.com](https://atlas-surveillance.com))
 - **AGAR:** Australian Group on Antimicrobial Resistance GnSOP and ASSOP 2023 annual reports
 - **C. difficile risk:** Slimings C, Riley TV. *J Antimicrob Chemother* 2014;69:881–91 (PMID [24324224](https://pubmed.ncbi.nlm.nih.gov/24324224/))
-- **Therapeutic Guidelines:** eTG Complete: Antibiotic (2024)
+- **Therapeutic Guidelines:** eTG Complete: Antibiotic. Melbourne: Therapeutic Guidelines Limited; 2024. Cited only; no guideline content is reproduced in this repository.
 
 ## Pre-registration
 
