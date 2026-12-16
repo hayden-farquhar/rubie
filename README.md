@@ -1,5 +1,15 @@
 # RUBIE — Rural Updating Bayesian Infection Engine
 
+> ## WITHDRAWN
+>
+> This work was withdrawn by the author on 16 December 2026 and must not be used to guide
+> treatment. The preprint it accompanied has been withdrawn; the withdrawal notice at
+> [10.5281/zenodo.19674016](https://doi.org/10.5281/zenodo.19674016) sets out the reasons, which
+> include a validation that could not fail, incorrect handling of documented allergy, defects in
+> 18 of the 36 references, and two quantitative claims that their sources contradict.
+>
+> This repository is archived for the record only.
+
 A hierarchical Bayesian decision tool for empirical antibiotic selection in rural Australian hospitals. RUBIE combines regional antimicrobial susceptibility surveillance data (ATLAS Oceania + AGAR) with local hospital antibiogram data through conjugate Beta-Binomial updating, integrated with a decision-theoretic utility framework that balances susceptibility against *C. difficile* risk, spectrum pressure, and cost.
 
 **Research prototype — not for clinical use without local institutional review and prospective validation.**
@@ -93,9 +103,10 @@ rubie/
 
 ## Citation
 
-If you use RUBIE in your research, please cite:
-
-> Farquhar H. A hierarchical Bayesian decision tool for empirical antibiotic selection in rural Australian hospitals using regional susceptibility priors. *Zenodo* 2026. [DOI: 10.5281/zenodo.19674016](https://doi.org/10.5281/zenodo.19674016)
+RUBIE is withdrawn and should not be cited or used. The preprint describing it was withdrawn on
+16 December 2026; the withdrawal notice at [10.5281/zenodo.19674016](https://doi.org/10.5281/zenodo.19674016)
+sets out why. The hosted application has been taken offline. This repository is archived for the
+record only and must not be used to guide treatment.
 
 ## License
 
